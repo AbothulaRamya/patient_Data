@@ -1,0 +1,15 @@
+[package]
+name = "Patient_Data"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x7fad517ca6572548e4691e0123ae080c704dd89b76c11122e0797db88c9ac44a"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
